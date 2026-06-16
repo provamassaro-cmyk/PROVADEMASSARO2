@@ -1,0 +1,23 @@
+# Node
+node_modules/
+
+# Build
+dist/
+.vite/
+
+# Logs
+npm-debug.log*
+
+# Env files
+.env
+.env.local
+
+# OS files
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Single-file plugin output
+*.html
